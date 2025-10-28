@@ -3,7 +3,7 @@
 A simple social media web app (LinkedIn Clone)
 
 ## 🌐 Live Demo
-[View Live Project](linkedin-clone1-five.vercel.app)
+[View Live Project](linkedin-clone1-two.vercel.app)
 
 ## ⚙️ Tech Stack
 - Frontend: HTML, CSS (Tailwind)

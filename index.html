@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkedIn Clone Demo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <div class="bg-blue-600 text-white rounded-full px-3 py-1 text-lg font-bold">in</div>
+        <span class="text-gray-800 text-lg font-semibold">LinkedIn Clone</span>
+      </div>
+      <input type="text" placeholder="Search..." class="hidden md:block w-72 px-4 py-2 border rounded-full focus:ring focus:ring-blue-300"/>
+      <div class="flex items-center space-x-4">
+        <img src="https://i.pravatar.cc/40?img=3" alt="Profile" class="w-10 h-10 rounded-full border" />
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main content -->
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-6 mt-6 px-4">
+
+    <!-- Left sidebar -->
+    <aside class="hidden md:block bg-white rounded-2xl shadow p-4 h-fit">
+      <div class="flex flex-col items-center text-center">
+        <img src="https://i.pravatar.cc/80?img=5" class="rounded-full mb-3" />
+        <h2 class="font-semibold text-gray-800">Raj</h2>
+        <p class="text-sm text-gray-500 mb-2">Engineering Student | Developer</p>
+        <button class="text-blue-600 text-sm font-medium hover:underline">View Profile</button>
+      </div>
+    </aside>
+
+    <!-- Feed Section -->
+    <main class="col-span-2 space-y-6">
+      <!-- Post creation -->
+      <div class="bg-white shadow rounded-2xl p-4">
+        <div class="flex items-start space-x-3">
+          <img src="https://i.pravatar.cc/40?img=3" alt="User" class="w-10 h-10 rounded-full"/>
+          <textarea placeholder="Start a post..." class="w-full border rounded-xl p-3 focus:ring focus:ring-blue-300 resize-none"></textarea>
+        </div>
+        <div class="flex justify-between mt-3">
+          <div class="flex space-x-3 text-gray-500">
+            <button class="flex items-center space-x-1 hover:text-blue-600"><span>📷</span><span>Photo</span></button>
+            <button class="flex items-center space-x-1 hover:text-blue-600"><span>🎥</span><span>Video</span></button>
+            <button class="flex items-center space-x-1 hover:text-blue-600"><span>📰</span><span>Article</span></button>
+          </div>
+          <button class="bg-blue-600 text-white px-4 py-1 rounded-full hover:bg-blue-700 transition">Post</button>
+        </div>
+      </div>
+
+      <!-- Posts -->
+      <div class="bg-white shadow rounded-2xl p-4">
+        <div class="flex items-center space-x-3">
+          <img src="https://i.pravatar.cc/40?img=7" class="w-10 h-10 rounded-full"/>
+          <div>
+            <h3 class="font-semibold text-gray-800">Rohit Raj</h3>
+            <p class="text-sm text-gray-500">1h ago</p>
+          </div>
+        </div>
+        <p class="mt-3 text-gray-700">🚀 Excited to share my latest project on DevOps pipelines — automated CI/CD using Jenkins, Docker, and AWS!</p>
+        <div class="bg-gray-100 rounded-lg mt-3 h-48 flex items-center justify-center text-gray-400">[ Project Screenshot ]</div>
+        <div class="flex justify-between text-gray-500 text-sm mt-3 pt-3 border-t">
+          <button class="hover:text-blue-600">👍 Like</button>
+          <button class="hover:text-blue-600">💬 Comment</button>
+          <button class="hover:text-blue-600">🔗 Share</button>
+        </div>
+      </div>
+
+      <div class="bg-white shadow rounded-2xl p-4">
+        <div class="flex items-center space-x-3">
+          <img src="https://i.pravatar.cc/40?img=8" class="w-10 h-10 rounded-full"/>
+          <div>
+            <h3 class="font-semibold text-gray-800">Raj</h3>
+            <p class="text-sm text-gray-500">3h ago</p>
+          </div>
+        </div>
+        <p class="mt-3 text-gray-700">🔥 Just completed my full-stack project — a personal portfolio site built using React + Tailwind + Node.js!</p>
+        <div class="bg-gray-100 rounded-lg mt-3 h-48 flex items-center justify-center text-gray-400">[ Portfolio Screenshot ]</div>
+        <div class="flex justify-between text-gray-500 text-sm mt-3 pt-3 border-t">
+          <button class="hover:text-blue-600">👍 Like</button>
+          <button class="hover:text-blue-600">💬 Comment</button>
+          <button class="hover:text-blue-600">🔗 Share</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Right sidebar -->
+    <aside class="hidden md:block bg-white rounded-2xl shadow p-4 h-fit">
+      <h2 class="font-semibold text-gray-800 mb-3">Suggested Connections</h2>
+      <div class="space-y-3">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-2">
+            <img src="https://i.pravatar.cc/40?img=11" class="rounded-full"/>
+            <span class="text-sm font-medium text-gray-700">Ananya Sharma</span>
+          </div>
+          <button class="text-blue-600 text-sm font-medium hover:underline">Connect</button>
+        </div>
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-2">
+            <img src="https://i.pravatar.cc/40?img=12" class="rounded-full"/>
+            <span class="text-sm font-medium text-gray-700">Rahul Verma</span>
+          </div>
+          <button class="text-blue-600 text-sm font-medium hover:underline">Connect</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Footer -->
+  <footer class="mt-10 py-4 text-center text-gray-500 text-sm">
+    © 2025 LinkedIn Clone by Raj | Built with ❤️ using Tailwind CSS
+  </footer>
+</body>
+</html>
